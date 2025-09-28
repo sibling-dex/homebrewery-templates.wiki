@@ -5,5 +5,5 @@
   <img src="https://sibling-dex.github.io/homebrewery-templates/thumbs/Dragonbane%20-%20Steadings%20&%20Followers%20-%20p1.png" width="280px"/>
 </a>
 <a href="https://sibling-dex.github.io/homebrewery-templates/pdf/Dragonbane%20-%20Vessels%20%26%20Vehicles.pdf">
-  <img src="https://sibling-dex.github.io/homebrewery-templates/thumbs/Dragonbane%20-%20Vessels%20&%20Vehicles%20-%20p1.png" width="280px"/>
+  <img src="https://sibling-dex.github.io/homebrewery-templates/thumbs/Dragonbane%20-%20Vessels%20-%20p1.png" width="280px"/>
 </a>
